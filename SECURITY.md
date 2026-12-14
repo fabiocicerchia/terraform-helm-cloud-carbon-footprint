@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-helm-cloud-carbon-footprint` receives security fixes.
+Only the latest release of `terraform-helm-cloud-carbon-footprint` receives security fixes.
 
 ## Reporting a vulnerability
 
